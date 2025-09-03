@@ -15,8 +15,7 @@ function About(){
           reuniting lost items with their rightful owners.
         </p>
         <footer>
-            <p>Copyright &copy; 2023</p>
-            <p>Designed and Built by <a href="https://arjuncvinod.me">Arjun C Vinod</a></p>
+            <p>Designed and Built by <a href="https://arjuncvinod.me">Pratyush Nayak, Abhishek Mitra, Bhagyaraj Nayak, Abhinav Banerjee, Archan Kumar Bose</a></p>
         </footer>
       </section>
       
